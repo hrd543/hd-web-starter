@@ -1,0 +1,22 @@
+{
+  "name": "hd-web-site",
+  "version": "0.0.1",
+  "description": "My hd-web site",
+  "scripts": {
+    "build": "hd build",
+    "dev": "hd dev"
+  },
+  "dependencies": {
+    "@hd-web/components": "^0.5.0",
+    "hd-web": "^0.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.2.0",
+    "eslint-plugin-simple-import-sort": "^13.0.0",
+    "prettier": "^3.8.3",
+    "typescript": "^6.0.2",
+    "typescript-eslint": "^8.58.2"
+  },
+  "type": "module"
+}
